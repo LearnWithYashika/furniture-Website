@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitneZe - Checkout</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">PureLiving</div>
+        <nav>
+            <ul class="nav-link">
+                <li><a href="About.html">About Us</a></li>
+                <li><a href="Product.html">Products</a></li>
+                <li><a href="Cart.html">MyCart</a></li>
+                <li><a href="CheckOut.html" class="active">Check Out</a></li>
+            </ul>
+        </nav>
+        <div class="header-butn">
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+        </div>
+    </header>
+
+    <div class="checkout-container">
+        <!-- LEFT SIDE: SHIPPING FORM -->
+        <div class="checkout-left">
+            <h2>Shipping Information</h2>
+
+            <form id="checkout-form">
+                <label>Full Name</label>
+                <input type="text" id="name" required>
+
+                <label>Email</label>
+                <input type="email" id="email" required>
+
+                <label>Phone Number</label>
+                <input type="text" id="phone" required>
+
+                <label>Address</label>
+                <textarea id="address" required></textarea>
+
+                <label>Payment Method</label>
+                <select id="payment" required>
+                    <option value="">Select Payment Method</option>
+                    <option value="credit-card">Credit/Debit Card</option>
+                    <option value="cod">Cash on Delivery</option>
+                    <option value="paypal">PayPal</option>
+                </select>
+
+                <button type="submit" class="place-order">Place Order</button>
+            </form>
+        </div>
+
+        <!-- RIGHT SIDE: ORDER SUMMARY -->
+        <div class="checkout-right">
+            <h2>Order Summary</h2>
+            <div id="order-items"></div>
+
+            <div class="order-totals">
+                <p>Subtotal: <span id="subtotal">$0.00</span></p>
+                <p>Tax (10%): <span id="tax">$0.00</span></p>
+                <p>Delivery Fee: <span id="delivery">$20.00</span></p>
+                <hr>
+                <p class="total">Total: <span id="total">$0.00</span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="checkout.js"></script>
+
+</body>
+</html>

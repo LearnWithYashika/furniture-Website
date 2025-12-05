@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PureLiving - Products</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo">PureLiving</div>
+
+        <nav>
+            <ul class="nav-link">
+                <li><a href="About.html">About Us</a></li>
+                <li><a href="Product.html" class="active">Products</a></li>
+                <li><a href="Cart.html">MyCart</a></li>
+                <li><a href="CheckOut.html">Check Out</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-butn">
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+        </div>
+    </header>
+
+    <!-- CATEGORY NAVIGATION -->
+    <div>
+        <hr class="line-across">
+
+        <div class="list">
+            <ul class="nav-link" id="category-list">
+                <!-- Categories will be inserted dynamically from products.js -->
+            </ul>
+        </div>
+    </div>
+
+    <!-- TOP BAR OPTIONS -->
+    <div class="top-bar">
+        <span>Filter Options</span>
+
+        <span id="product-count">Showing 0 products</span>
+
+        <form>
+            <span>Sort:</span>
+            <select name="sorting" id="sort-select">
+                <option value="default">Default</option>
+                <option value="popular">Most Popular</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+            </select>
+        </form>
+    </div>
+
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+
+        <!-- SIDEBAR FILTERS -->
+        <div class="Sidebar">
+
+            <h3>By Price</h3>
+            <small>Range:</small>
+            <span>$0 - $2000</span><br>
+            <input type="range" min="0" max="2000" id="price-range">
+
+            <h3>By Material</h3>
+            <label><input type="checkbox" class="material" value="wood"> Wood</label>
+            <label><input type="checkbox" class="material" value="metal"> Metal</label>
+            <label><input type="checkbox" class="material" value="glass"> Glass</label>
+            <label><input type="checkbox" class="material" value="fabric"> Fabric</label>
+            <label><input type="checkbox" class="material" value="leather"> Leather</label>
+
+            <h3>By Room Type</h3>
+            <label><input type="checkbox" class="room" value="living-room"> Living Room</label>
+            <label><input type="checkbox" class="room" value="bedroom"> Bedroom</label>
+            <label><input type="checkbox" class="room" value="dining-room"> Dining Room</label>
+            <label><input type="checkbox" class="room" value="office"> Office</label>
+
+            <h3>By Brand</h3>
+            <label><input type="checkbox" class="brand" value="ikea"> IKEA</label>
+            <label><input type="checkbox" class="brand" value="ashley"> Ashley</label>
+            <label><input type="checkbox" class="brand" value="urban-ladder"> Urban Ladder</label>
+            <label><input type="checkbox" class="brand" value="home-center"> Home Center</label>
+
+            <h3>By Discount</h3>
+            <label><input type="checkbox" class="discount" value="10"> 10% or more</label>
+            <label><input type="checkbox" class="discount" value="20"> 20% or more</label>
+            <label><input type="checkbox" class="discount" value="30"> 30% or more</label>
+            <label><input type="checkbox" class="discount" value="50"> 50% or more</label>
+
+            <h3>Availability</h3>
+            <label><input type="checkbox" class="stock" value="in-stock"> In Stock</label>
+            <label><input type="checkbox" class="stock" value="coming-soon"> Coming Soon</label>
+
+            <h3>Customer Reviews</h3>
+
+            <label><input type="checkbox" class="review" value="5">
+                <span class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </span> 5 Stars
+            </label>
+
+            <label><input type="checkbox" class="review" value="4">
+                <span class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                </span> 4 Stars
+            </label>
+
+            <label><input type="checkbox" class="review" value="3">
+                <span class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i>
+                </span> 3 Stars
+            </label>
+
+            <label><input type="checkbox" class="review" value="2">
+                <span class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i>
+                </span> 2 Stars
+            </label>
+
+            <label><input type="checkbox" class="review" value="1">
+                <span class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i>
+                </span> 1 Star
+            </label>
+
+        </div>
+
+        <!-- PRODUCT GRID -->
+        <div class="product" id="product-grid">
+            <!-- Products will be generated dynamically from products.js -->
+        </div>
+
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="products.js"></script>
+    <script src="Cart.js"></script>
+    
+
+</body>
+</html>
